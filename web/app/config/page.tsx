@@ -16,7 +16,7 @@ export default function ConfigPage() {
         .from("config")
         .select("key,data,version")
         .eq("key", "knightpro_v2")
-        .single();
+        .maybeSingle();
 
       if (isMounted && data) {
         setJsonText(JSON.stringify(data.data, null, 2));

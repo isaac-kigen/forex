@@ -40,7 +40,7 @@ export default function DashboardPage() {
         .from("config")
         .select("key,data,updated_at")
         .eq("key", "knightpro_v2")
-        .single();
+        .maybeSingle();
 
       if (isMounted) {
         setAccounts(accountsData ?? []);
